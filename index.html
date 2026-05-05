@@ -150,6 +150,71 @@
             line-height: 1.5;
             color: var(--muted);
         }
+
+        .connect-lede {
+            margin: -0.4rem 0 0.65rem;
+            color: var(--text);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            gap: 0.5rem 0.65rem;
+            margin: 0 0 1.25rem;
+            max-width: 22rem;
+        }
+
+        .contact-form label {
+            flex: 1 1 100%;
+            font-size: 0.9375rem;
+            color: var(--muted);
+        }
+
+        .contact-form input[type="email"] {
+            flex: 1 1 12rem;
+            min-width: 0;
+            padding: 0.55rem 0.65rem;
+            font: inherit;
+            letter-spacing: inherit;
+            color: var(--text);
+            background: var(--bg);
+            border: 1px solid var(--faint);
+            border-radius: 6px;
+        }
+
+        .contact-form input[type="email"]:focus {
+            outline: none;
+            border-color: var(--link);
+            box-shadow: 0 0 0 2px color-mix(in srgb, var(--link) 25%, transparent);
+        }
+
+        .contact-form button {
+            padding: 0.55rem 0.85rem;
+            font: inherit;
+            font-weight: 600;
+            letter-spacing: inherit;
+            color: var(--bg);
+            background: var(--text);
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            opacity: 0.9;
+        }
+
+        .contact-form button:focus-visible {
+            outline: 2px solid var(--link);
+            outline-offset: 3px;
+        }
+
+        #form-thanks:not([hidden]) {
+            margin: 0 0 1rem;
+            font-size: 0.9375rem;
+            color: var(--muted);
+        }
     </style>
 </head>
 <body>
@@ -164,7 +229,7 @@
                 <h2 id="about-heading">A little bit about me</h2>
                 <ul>
                     <li>I'm currently living in Northern California, enjoying the access to nature</li>
-                    <li>At work, I am building Agentic AI platforms and applications for an energy software startup, Equilibrium Energy</li>
+                    <li>At work, I build AI agents and the software around them at Equilibrium Energy, a startup that makes tools for people who run and plan the power grid</li>
                     <li>In my personal life, I am running trail ultra marathons and taking on personal projects.</li>
                     <li>My superpowers are finding new solutions to old problems with AI, finding new solutions to new problems caused by AI, and my ability to execute</li>
                 </ul>
@@ -173,10 +238,8 @@
             <section aria-labelledby="work-depth-heading">
                 <h2 id="work-depth-heading">My work</h2>
                 <ul>
-                    <li>I own the agentic platform on PowerOS. That is the layer that decides if we end up genuinely agent-native or only agent-adjacent.</li>
-                    <li>My scope is the capabilities agents run on: context layer, evaluations, standardized MCP, agentic chat, tracing, and edge orchestration.</li>
-                    <li>I also own agentic productivity and benchmarks so teams can ship faster and we know when an agent is ready for production.</li>
-                    <li>I treat agents as the long-term filter for how the whole product gets judged. I build the trust and foundation for that.</li>
+                    <li>I own the core platform that AI agents run on inside Equilibrium's product. The bet is that our software should be built around agents from the ground up, not as a thin AI layer on top.</li>
+                    <li>I also own internal developer tooling on top of that stack, plus benchmarks so we know when an assistant is ready to ship and when it still needs work.</li>
                 </ul>
             </section>
 
@@ -203,24 +266,22 @@
             <section aria-labelledby="proud-heading">
                 <h2 id="proud-heading">Some things I am proud of</h2>
                 <ul>
-                    <li>The product I built was launched on stage at 2025 New York Climate Week, as Equilibrium Energy's showcase AI product!</li>
-                    <li>I am a founding member of Equilibrium Energy's Agentic AI team, at the center of building the Agentic platform for energy</li>
+                    <li>The product I built, the <a href="https://www.linkedin.com/feed/update/urn:li:activity:7376997749592002561/">Strategy Workbench</a>, was launched on stage at 2025 New York Climate Week as Equilibrium Energy's showcase AI product.</li>
+                    <li>I am a founding member of Equilibrium's team building AI agents for the energy industry, at the center of how those agents are designed and shipped</li>
                 </ul>
             </section>
 
             <section aria-labelledby="working-on-heading">
                 <h2 id="working-on-heading">Some things I am working on</h2>
                 <ul>
-                    <li><a href="https://github.com/adamcweir/pathos">Pathos</a>. Passion and project tracking.</li>
-                    <li>Empathy Simulator. A question I am poking at: if we interacted more, would we have more empathy for one another?</li>
-                    <li>Woodworking. A set of double Adirondack chairs.</li>
-                    <li>Coaching at Deep End Fitness.</li>
+                    <li>Woodworking. <a href="https://drive.google.com/drive/u/1/folders/1oemjYJ2XYSrac2vwu4_OfpNaDaIvOJPg">A set of double Adirondack chairs</a>.</li>
+                    <li><a href="https://www.deependfitness.com/">Deep End Fitness</a> instructor.</li>
                 </ul>
             </section>
 
             <section aria-labelledby="find-me-heading">
                 <h2 id="find-me-heading">Where you can find me</h2>
-                <p class="section-note">In this order. Want more detail? Email <a href="mailto:adamchrisweir@gmail.com">adamchrisweir@gmail.com</a>.</p>
+                <p class="section-note">In this order.</p>
                 <ol>
                     <li><a href="https://www.linkedin.com/in/adamcweir/">LinkedIn</a></li>
                     <li><a href="https://adamame12.substack.com/">Substack</a></li>
@@ -229,7 +290,31 @@
                     <li><a href="https://www.strava.com/athletes/129433491">Strava</a></li>
                 </ol>
             </section>
+
+            <section aria-labelledby="connect-heading">
+                <h2 id="connect-heading">Connect</h2>
+                <p class="section-note connect-lede">Want to connect? Enter your email and I'll reach out.</p>
+                <p id="form-thanks" class="section-note" hidden>Thanks. I will be in touch.</p>
+                <form class="contact-form" action="https://formsubmit.co/adamchrisweir@gmail.com" method="post">
+                    <input type="hidden" name="_subject" value="adamweir.me: someone asked you to reach out">
+                    <input type="hidden" name="_next" value="https://adamweir.me/?thanks=1">
+                    <label for="visitor-email">Your email</label>
+                    <input id="visitor-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+                    <button type="submit">Send</button>
+                </form>
+            </section>
         </main>
     </div>
+    <script>
+        (function () {
+            if (new URLSearchParams(window.location.search).get("thanks") === "1") {
+                var el = document.getElementById("form-thanks");
+                if (el) el.hidden = false;
+                try {
+                    window.history.replaceState({}, "", window.location.pathname + window.location.hash);
+                } catch (e) {}
+            }
+        })();
+    </script>
 </body>
 </html>
