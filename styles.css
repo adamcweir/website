@@ -42,7 +42,7 @@ body {
 }
 
 .wrap {
-    max-width: 46rem;
+    max-width: 52rem;
     margin: 0 auto;
     padding: clamp(2.5rem, 8vw, 4.5rem) clamp(1.35rem, 5vw, 2rem) 4rem;
 }
@@ -442,7 +442,7 @@ main ol li::marker {
 
 @media (min-width: 640px) {
     .work-item summary {
-        grid-template-columns: 12.5rem 1fr auto;
+        grid-template-columns: 14rem 1fr auto;
         grid-template-areas: "title teaser toggle";
         align-items: baseline;
     }

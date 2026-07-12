@@ -20,23 +20,14 @@
 
         <header>
             <h1>About</h1>
-            <p class="lede">A little more context on who I am and what I care about.</p>
+            <p class="lede">Leading a project-based life</p>
         </header>
 
         <main>
             <section aria-labelledby="about-heading">
                 <h2 id="about-heading">A little bit about me</h2>
                 <ul>
-                    <li>I'm currently living in Northern California, enjoying the access to nature</li>
-                    <li>At work, I build AI agents and the software around them at Equilibrium Energy, a startup that makes tools for people who run and plan the power grid</li>
-                    <li>In my personal life, I am running trail ultra marathons and taking on personal projects.</li>
-                    <li>My superpowers are finding new solutions to old problems with AI, finding new solutions to new problems caused by AI, and my ability to execute</li>
-                </ul>
-            </section>
-
-            <section aria-labelledby="personal-heading">
-                <h2 id="personal-heading">Me personally</h2>
-                <ul>
+                    <li>I live in Northern California and take the access to nature seriously.</li>
                     <li>I run trail ultramarathons. That is where I practice endurance and problem solving when it gets hard.</li>
                     <li>I am a cancer survivor. Resilience and showing up matter a lot to how I work.</li>
                     <li>I take on daunting challenges. I work hard. I care a lot about my life and the people in it.</li>
@@ -74,30 +65,8 @@
                 </ol>
             </section>
 
-            <section aria-labelledby="connect-heading">
-                <h2 id="connect-heading">Connect</h2>
-                <p class="section-note connect-lede">Want to connect? Enter your email and I'll reach out. Looking to hire me for ops / AI work? <a href="hire.html">Start here</a>.</p>
-                <p id="form-thanks" class="section-note" hidden>Thanks. I will be in touch.</p>
-                <form class="contact-form" action="https://formsubmit.co/adamchrisweir@gmail.com" method="post">
-                    <input type="hidden" name="_subject" value="adamweir.me: someone asked you to reach out">
-                    <input type="hidden" name="_next" value="https://adamweir.me/about.html?thanks=1">
-                    <label for="visitor-email">Your email</label>
-                    <input id="visitor-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
-                    <button type="submit">Send</button>
-                </form>
-            </section>
+            <p class="section-note">If you want the work side, that’s on <a href="hire.html">Hire me</a>.</p>
         </main>
     </div>
-    <script>
-        (function () {
-            if (new URLSearchParams(window.location.search).get("thanks") === "1") {
-                var el = document.getElementById("form-thanks");
-                if (el) el.hidden = false;
-                try {
-                    window.history.replaceState({}, "", window.location.pathname + window.location.hash);
-                } catch (e) {}
-            }
-        })();
-    </script>
 </body>
 </html>
